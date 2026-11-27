@@ -1,0 +1,20 @@
+(version 1)
+# ESP32-S3 (U5) RF neck
+(rule "RF neck at U5 - width"
+   (condition "A.NetClass == 'RF' && A.insideCourtyard('U5')")
+   (constraint track_width (min 0.127mm) (opt 0.15mm)))
+(rule "RF neck at U5 - clearance"
+   (condition "A.NetClass == 'RF' && (A.insideCourtyard('U5') || A.memberOfFootprint('U5'))")
+   (constraint clearance (min 0.127mm)))
+# ESP32-C6 (U8) RF neck
+(rule "RF neck at U8 - width"
+   (condition "A.NetClass == 'RF' && A.insideCourtyard('U8')")
+   (constraint track_width (min 0.127mm) (opt 0.15mm)))
+(rule "RF neck at U8 - clearance"
+   (condition "A.NetClass == 'RF' && (A.insideCourtyard('U8') || A.memberOfFootprint('U8'))")
+   (constraint clearance (min 0.127mm)))
+# MPR121 (U7) fan-out: electrode and REXT traces run side by side at the 0.5 mm pitch IC.
+# The 0.5 mm 'touch' clearance is meant against other nets; between two touch nets 0.25 mm is accepted.
+(rule "touch to touch"
+   (condition "A.NetClass == 'touch' && B.NetClass == 'touch'")
+   (constraint clearance (min 0.25mm)))

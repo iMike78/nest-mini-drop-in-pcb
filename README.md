@@ -61,11 +61,12 @@ Developing new ESPHome features is out of scope for this repository. The Voice P
 ## Current status
 
 > [!CAUTION]
-> The rev 3 schematic and PCB are complete and pass ERC/DRC, but the design has **not yet been validated on hardware**. A prototype run is the next step. Do not order production quantities from these files yet.
+> The rev 3 schematic and PCB are complete and pass ERC/DRC, but the design has **not yet been validated on hardware**. The first prototype batch (chip-antenna version) is being manufactured by Elecrow, and the hardware validation round starts when the boards arrive. Do not order production quantities from these files yet.
 
 - Schematic and layout are complete (KiCad 10), with schematic/PCB parity and no unconnected items.
-- The final BOM / MPN review is still in progress.
-- Mechanical fit of the 5.1 mm tall amplifier output inductors (L11/L12) must be checked on the prototype.
+- The BOM / MPN review for the prototype batch is complete.
+- Mechanical fit of the amplifier output inductors (L11/L12) must be checked on the prototype.
+- The Johanson chip antenna is often out of stock, so an alternative layout with PCB antennas is on the drawing board.
 - The ESPHome configuration in this repository (`MiciMike.yaml`) targets an earlier hardware revision and **does not match** the current board.
 - ESP32-P4 audio firmware (microphone processing) is under development.
 
@@ -133,7 +134,7 @@ Use only one supply input at a time. When feeding +5 V or +3.3 V directly, the r
 
 ## Audio
 
-- TAS5805M in **mono PBTL** mode with pre-filter paralleling (OUT_A+ ∥ OUT_A− → L11 and OUT_B+ ∥ OUT_B− → L12, per TI TAS5805M PBTL wiring), output filter with 2x Coilcraft XAL5050-103 (10 µH) inductors.
+- TAS5805M in **mono PBTL** mode with pre-filter paralleling (OUT_A+ ∥ OUT_A− → L11 and OUT_B+ ∥ OUT_B− → L12, per TI TAS5805M PBTL wiring), output filter with 2x cjiang FEXL0550A-100M (10 µH) inductors.
 - Original 4 Ω / 15 W speaker. The original firmware limits the amplifier to about 40 %. The firmware must set PBTL mode (`DAMP_PBTL`) and a gain / power limit that suits the speaker and the 14 V / 1.1 A supply.
 - Speaker connection: TE 1775443-2 connector (J5) or the parallel solder pads TP8/TP9.
 
@@ -172,7 +173,7 @@ After the first flash, the S3 can update the P4 and the C6 over UART, controllin
 - S3 controls the P4 and C6 boot/reset lines and has a UART to both.
 - 14 V input protection added (series Schottky + TVS), plus bench supply pads TP1/TP4 (14 V) and test pads TP2 (5 V) / TP3 (3.3 V).
 - Speaker solder pads TP8/TP9 added next to the speaker connector.
-- TAS5805M changed to mono PBTL with 10 µH / XAL5050 output inductors.
+- TAS5805M changed to mono PBTL with 10 µH output inductors.
 - Microphone buffer and microphone LDO controlled by the hardware mute switch.
 - TPS62130 regulators: DEF tied to GND, PG not used.
 - Complete re-layout in KiCad 10, with RF keepouts, matching networks and via fencing for both antennas.

@@ -26891,7 +26891,7 @@
 				)
 			)
 		)
-		(property "DCR" "41 mOhm"
+		(property "DCR" "43 mOhm"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26904,7 +26904,7 @@
 				)
 			)
 		)
-		(property "Current" "4.9A"
+		(property "Current" "5A"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26930,7 +26930,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C5441578"
+		(property "LCSC Part #" "C5378517"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26943,7 +26943,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Coilcraft"
+		(property "Manufacturer" "cjiang"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26956,7 +26956,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "XAL5050-103MEC"
+		(property "Manufacturer Part" "FEXL0550A-100M"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26969,7 +26969,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C5441578"
+		(property "Supplier Part" "C5378517"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26982,7 +26982,7 @@
 				)
 			)
 		)
-		(property "Isat" ""
+		(property "Isat" "6.5A"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -42326,7 +42326,7 @@
 				)
 			)
 		)
-		(property "DCR" "41 mOhm"
+		(property "DCR" "43 mOhm"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -42339,7 +42339,7 @@
 				)
 			)
 		)
-		(property "Current" "4.9A"
+		(property "Current" "5A"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -42365,7 +42365,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C5441578"
+		(property "LCSC Part #" "C5378517"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -42378,7 +42378,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Coilcraft"
+		(property "Manufacturer" "cjiang"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -42391,7 +42391,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "XAL5050-103MEC"
+		(property "Manufacturer Part" "FEXL0550A-100M"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -42404,7 +42404,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C5441578"
+		(property "Supplier Part" "C5378517"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -42417,7 +42417,7 @@
 				)
 			)
 		)
-		(property "Isat" ""
+		(property "Isat" "6.5A"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
