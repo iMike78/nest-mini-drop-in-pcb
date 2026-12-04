@@ -40,6 +40,12 @@ Tip! If you are instead looking for a similar drop-in PCB replacement for the "G
 
 Both are fully open-source hardware projects. They take concept inspiration from the [Onju Voice](https://github.com/justLV/onju-voice) and from the [Home Assistant Voice Preview Edition](https://www.home-assistant.io/blog/2024/12/19/voice-preview-edition-the-era-of-open-voice/) by the Open Home Foundation and Nabu Casa.
 
+## The prototypes are almost ready to ship
+
+<img width="800" height="800" alt="kép" src="https://github.com/user-attachments/assets/1953df5d-aa92-4723-9ab1-1bd13828bc89" />
+<img width="800" height="800" alt="kép" src="https://github.com/user-attachments/assets/8c0bf208-3d5c-470e-a0ba-288c0bd7344c" />
+
+
 # Project scope
 
 The goal of this project is a custom replacement PCB for the Google Nest Mini (2nd Gen) that fits the original enclosure and reuses the original speaker, power supply, flex cable, mute switch and touch surface.
