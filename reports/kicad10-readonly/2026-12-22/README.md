@@ -1,23 +1,23 @@
 # KiCad 10 read-only ERC/DRC report
 
-Generated with KiCad CLI 10.0.7 on 2026-12-22 from commit `17d3002` (rev 3). It replaces the 2026-09-26 baseline, which was taken before the rev 3 layout was finished. No repair, zone refill, board save, or design-file write was requested.
+Generated with KiCad CLI 10.0.7 on 2026-12-22 from commit `d4767b9` (rev 3 with the GNDA, buck and Qwiic changes). It replaces the 2026-09-26 baseline, which was taken before the rev 3 layout was finished. No repair, zone refill, board save, or design-file write was requested.
 
 ## ERC
 
 - Source: `nest-mini-v2-drop-in-pcb.kicad_sch`
 - Active errors: 0
 - Excluded errors: 29
-- Warnings: 115 (4 of them excluded)
+- Warnings: 117 (4 of them excluded)
 
 | Type | Count |
 | --- | ---: |
 | Missing symbol library | 69 |
-| Missing footprint library link | 28 |
+| Missing footprint library link | 29 |
 | Power input not driven (excluded) | 27 |
 | Pin-to-pin rule conflict | 13 |
 | Symbol differs from library copy | 4 |
 | Input pin not driven (excluded) | 2 |
-| Multiple net names | 1 |
+| Multiple net names | 2 |
 
 ## DRC
 
