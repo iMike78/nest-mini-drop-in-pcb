@@ -1,0 +1,474 @@
+ERC report (2026-12-22T07:14:41, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(17.78 mm, 82.55 mm): Symbol #PWR03 [+14V]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Onju'
+    ; warning
+    @(48.26 mm, 35.56 mm): Symbol POWER_IN1 [FH34SRJ-10S-0.5SH_50_]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'FH34SRJ-10S-0.5SH_50_'
+    ; warning
+    @(48.26 mm, 35.56 mm): Symbol POWER_IN1 [FH34SRJ-10S-0.5SH_50_]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Onju'
+    ; warning
+    @(69.85 mm, 97.79 mm): Symbol L1 [L]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(73.66 mm, 48.26 mm): Symbol #PWR02 [+14V]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Onju'
+    ; warning
+    @(199.39 mm, 95.25 mm): Symbol L3 [L]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Onju'
+    ; warning
+    @(208.28 mm, 35.56 mm): Symbol L2 [L]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(17.78 mm, 87.63 mm): Symbol #PWR0123 [ESP_3V3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(29.21 mm, 165.10 mm): Symbol #PWR0122 [ESP_3V3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(40.64 mm, 64.77 mm): Symbol #PWR0111 [ESP_3V3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(45.72 mm, 248.92 mm): Symbol #PWR0107 [ESP_3V3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(60.96 mm, 44.45 mm): Symbol #PWR0114 [ESP_3V3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(78.74 mm, 257.81 mm): Symbol #PWR0109 [ESP_3V3]
+[lib_symbol_mismatch]: Symbol 'Crystal_GND24' doesn't match copy in library 'Device'
+    ; warning
+    @(111.76 mm, 38.10 mm): Symbol Y3 [Crystal_GND24]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Onju'
+    ; warning
+    @(116.84 mm, 260.35 mm): Symbol FB3 [FerriteBead]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Espressif'
+    ; warning
+    @(124.46 mm, 124.46 mm): Symbol U4 [ESP32-P4X]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Espressif'
+    ; warning
+    @(124.46 mm, 124.46 mm): Symbol U4 [ESP32-P4X]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(127.00 mm, 259.08 mm): Symbol #PWR0104 [ESP_3V3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(179.07 mm, 62.23 mm): Symbol #PWR0115 [ESP_3V3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(203.20 mm, 116.84 mm): Symbol #PWR0112 [ESP_3V3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(204.47 mm, 30.48 mm): Symbol #PWR0117 [ESP_3V3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(205.74 mm, 182.88 mm): Symbol #PWR0120 [ESP_3V3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(217.17 mm, 68.58 mm): Symbol #PWR095 [ESP_3V3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(236.22 mm, 132.08 mm): Symbol #PWR098 [ESP_3V3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(247.65 mm, 68.58 mm): Symbol #PWR096 [ESP_3V3]
+[lib_symbol_mismatch]: Symbol 'Q_NPN_BEC' doesn't match copy in library 'Transistor_BJT'
+    ; warning
+    @(328.93 mm, 151.13 mm): Symbol Q3 [Q_NPN_BEC]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Onju'
+    ; warning
+    @(340.36 mm, 90.17 mm): Symbol U11 [SN74LVC125APWR]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(340.36 mm, 90.17 mm): Symbol U11 [SN74LVC125APWR]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Onju'
+    ; warning
+    @(349.25 mm, 182.88 mm): Symbol MK1 [T3902]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(349.25 mm, 182.88 mm): Symbol MK1 [T3902]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Onju'
+    ; warning
+    @(349.25 mm, 210.82 mm): Symbol MK2 [T3902]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(349.25 mm, 210.82 mm): Symbol MK2 [T3902]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Onju'
+    ; warning
+    @(349.25 mm, 238.76 mm): Symbol MK3 [T3902]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(349.25 mm, 238.76 mm): Symbol MK3 [T3902]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Onju'
+    ; warning
+    @(354.33 mm, 139.70 mm): Symbol U12 [TLV73333PDBVR]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(354.33 mm, 139.70 mm): Symbol U12 [TLV73333PDBVR]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Onju'
+    ; warning
+    @(370.84 mm, 82.55 mm): Symbol D3 [RB521S30T1G]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(370.84 mm, 82.55 mm): Symbol D3 [RB521S30T1G]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(377.19 mm, 21.59 mm): Symbol #PWR0149 [VDDIO]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(379.73 mm, 72.39 mm): Symbol #PWR0152 [ESP_3V3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(396.24 mm, 67.31 mm): Symbol #PWR0154 [VDDIO]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(397.51 mm, 201.93 mm): Symbol #PWR0156 [VDD_MIC]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(398.78 mm, 132.08 mm): Symbol #PWR0158 [VDD_MIC]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(398.78 mm, 172.72 mm): Symbol #PWR0160 [VDD_MIC]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(398.78 mm, 228.60 mm): Symbol #PWR0162 [VDD_MIC]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Onju'
+    ; warning
+    @(45.72 mm, 77.47 mm): Symbol LED1 [SK6812D-EC3210R]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(45.72 mm, 77.47 mm): Symbol LED1 [SK6812D-EC3210R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Onju'
+    ; warning
+    @(85.09 mm, 76.20 mm): Symbol LED2 [SK6812-E]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(85.09 mm, 76.20 mm): Symbol LED2 [SK6812-E]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Onju'
+    ; warning
+    @(125.73 mm, 76.20 mm): Symbol LED3 [SK6812-E]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(125.73 mm, 76.20 mm): Symbol LED3 [SK6812-E]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Onju'
+    ; warning
+    @(165.10 mm, 76.20 mm): Symbol LED4 [SK6812-E]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(165.10 mm, 76.20 mm): Symbol LED4 [SK6812-E]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Onju'
+    ; warning
+    @(204.47 mm, 76.20 mm): Symbol LED5 [SK6812-E]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(204.47 mm, 76.20 mm): Symbol LED5 [SK6812-E]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Onju'
+    ; warning
+    @(245.11 mm, 77.47 mm): Symbol LED6 [SK6812D-EC3210R]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(245.11 mm, 77.47 mm): Symbol LED6 [SK6812D-EC3210R]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(17.78 mm, 48.26 mm): Symbol AE1 [2450AT18A100E]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Onju'
+    ; warning
+    @(26.67 mm, 175.26 mm): Symbol FB1 [FerriteBead]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(31.75 mm, 127.00 mm): Symbol #PWR031 [ESP_3V3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(36.83 mm, 175.26 mm): Symbol #PWR033 [ESP_3V3]
+[lib_symbol_mismatch]: Symbol 'Crystal_GND24' doesn't match copy in library 'Device'
+    ; warning
+    @(53.34 mm, 67.31 mm): Symbol Y1 [Crystal_GND24]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(59.69 mm, 125.73 mm): Symbol #PWR040 [ESP_3V3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(73.66 mm, 171.45 mm): Symbol #PWR044 [ESP_3V3]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Onju'
+    ; warning
+    @(125.73 mm, 76.20 mm): Symbol U5 [ESP32-S3R8]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(125.73 mm, 76.20 mm): Symbol U5 [ESP32-S3R8]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(153.67 mm, 154.94 mm): Symbol #PWR046 [ESP_3V3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(167.64 mm, 43.18 mm): Symbol #PWR048 [ESP_3V3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(176.53 mm, 30.48 mm): Symbol #PWRe01 [ESP_3V3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(176.53 mm, 39.37 mm): Symbol #PWR052 [ESP_3V3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(189.23 mm, 35.56 mm): Symbol #PWR054 [ESP_3V3]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Onju'
+    ; warning
+    @(241.30 mm, 88.90 mm): Symbol U7 [MPR121QR2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(241.30 mm, 88.90 mm): Symbol U7 [MPR121QR2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(247.65 mm, 38.10 mm): Symbol #PWR062 [ESP_3V3]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Onju'
+    ; warning
+    @(264.16 mm, 88.90 mm): Symbol TP5 [TestPoint]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Onju'
+    ; warning
+    @(264.16 mm, 91.44 mm): Symbol TP7 [TestPoint]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Onju'
+    ; warning
+    @(264.16 mm, 93.98 mm): Symbol TP6 [TestPoint]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(19.05 mm, 53.34 mm): Symbol #PWR0234 [PVDD1]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(19.05 mm, 176.53 mm): Symbol #PWR0165 [+14V]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(44.45 mm, 177.80 mm): Symbol #PWR0168 [PVDD1]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(81.28 mm, 177.80 mm): Symbol #PWR0169 [PVDD1]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Onju'
+    ; warning
+    @(85.09 mm, 67.31 mm): Symbol U13 [TAS5805MPWPR]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(85.09 mm, 67.31 mm): Symbol U13 [TAS5805MPWPR]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Seeed_libdb'
+    ; warning
+    @(121.92 mm, 172.72 mm): Symbol R70 [Resistors/301010000]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(157.48 mm, 22.86 mm): Symbol #PWR0183 [PVDD1]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Onju'
+    ; warning
+    @(182.88 mm, 63.50 mm): Symbol J5 [1775443-2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(182.88 mm, 63.50 mm): Symbol J5 [1775443-2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(201.93 mm, 41.91 mm): Symbol #PWR0188 [PVDD1]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Onju'
+    ; warning
+    @(31.75 mm, 167.64 mm): Symbol FB2 [FerriteBead]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(41.91 mm, 167.64 mm): Symbol #PWR069 [ESP_3V3]
+[lib_symbol_mismatch]: Symbol 'Crystal_GND24' doesn't match copy in library 'Device'
+    ; warning
+    @(71.12 mm, 57.15 mm): Symbol Y2 [Crystal_GND24]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(80.01 mm, 91.44 mm): Symbol #PWR075 [ESP_3V3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(81.28 mm, 158.75 mm): Symbol #PWR067 [ESP_3V3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(124.46 mm, 160.02 mm): Symbol #PWR078 [ESP_3V3]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Onju'
+    ; warning
+    @(133.35 mm, 71.12 mm): Symbol U8 [ESP32-C6FH4]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(133.35 mm, 71.12 mm): Symbol U8 [ESP32-C6FH4]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(186.69 mm, 49.53 mm): Symbol #PWR082 [ESP_3V3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(209.55 mm, 46.99 mm): Symbol #PWR085 [ESP_3V3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(220.98 mm, 36.83 mm): Symbol #PWR087 [ESP_3V3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(236.22 mm, 43.18 mm): Symbol #PWR089 [ESP_3V3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(280.67 mm, 53.34 mm): Symbol AE2 [2450AT18A100E]
+
+***** Sheet /Power/
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error (excluded)
+    @(58.42 mm, 25.40 mm): Symbol #PWR01 Pin 1 [Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error (excluded)
+    @(73.66 mm, 48.26 mm): Symbol #PWR02 Pin 1 [Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error (excluded)
+    @(156.21 mm, 20.32 mm): Symbol #PWR04 Pin 1 [Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error (excluded)
+    @(156.21 mm, 20.32 mm): Symbol #PWR04 Pin 1 [Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error (excluded)
+    @(241.30 mm, 34.29 mm): Symbol #PWR024 Pin 1 [Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error (excluded)
+    @(241.30 mm, 34.29 mm): Symbol #PWR024 Pin 1 [Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error (excluded)
+    @(228.60 mm, 92.71 mm): Symbol #PWR05 Pin 1 [Power input, Line]
+
+***** Sheet /ESP32-S3R8/
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error (excluded)
+    @(31.75 mm, 127.00 mm): Symbol #PWR031 Pin 1 [Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error (excluded)
+    @(151.13 mm, 38.10 mm): Symbol U5 Pin 2 [VDD3P3, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error (excluded)
+    @(151.13 mm, 38.10 mm): Symbol U5 Pin 2 [VDD3P3, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error (excluded)
+    @(226.06 mm, 109.22 mm): Symbol U7 Pin 5 [VREG, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error (excluded)
+    @(226.06 mm, 109.22 mm): Symbol U7 Pin 5 [VREG, Power input, Line]
+
+***** Sheet /ESP32-C6FH8/
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error (excluded)
+    @(81.28 mm, 158.75 mm): Symbol #PWR067 Pin 1 [Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error (excluded)
+    @(161.29 mm, 43.18 mm): Symbol U8 Pin 2 [VDDA3P3, Power input, Line]
+
+***** Sheet /ESP32-P4/
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(97.79 mm, 80.01 mm): Symbol U4 Pin 102 [VDD_BAT, Bidirectional, Line]
+    @(127.00 mm, 260.35 mm): Symbol #FLG08 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(100.33 mm, 80.01 mm): Symbol U4 Pin 101 [VDD_ANA, Bidirectional, Line]
+    @(127.00 mm, 260.35 mm): Symbol #FLG08 Pin 1 [Power output, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error (excluded)
+    @(153.67 mm, 168.91 mm): Symbol U4 Pin 51 [VDD_USBPHY, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error (excluded)
+    @(184.15 mm, 152.40 mm): Symbol U4 Pin 54 [VDD_HP_1, Power input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error (excluded)
+    @(322.58 mm, 97.79 mm): Symbol U11 Pin 12 [4A, Input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error (excluded)
+    @(367.03 mm, 175.26 mm): Symbol MK1 Pin 5 [VDD, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error (excluded)
+    @(367.03 mm, 203.20 mm): Symbol MK2 Pin 5 [VDD, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error (excluded)
+    @(367.03 mm, 231.14 mm): Symbol MK3 Pin 5 [VDD, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error (excluded)
+    @(377.19 mm, 21.59 mm): Symbol #PWR0149 Pin 1 [Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error (excluded)
+    @(397.51 mm, 201.93 mm): Symbol #PWR0156 Pin 1 [Power input, Line]
+
+***** Sheet /AUDIO/
+[multiple_net_names]: Both GNDA and DGND are attached to the same items; GNDA will be used in the netlist
+    ; warning
+    @(168.91 mm, 33.02 mm): Symbol #PWR0185 Pin 1 [Power input, Line]
+    @(102.87 mm, 95.25 mm): Symbol U13 Hidden pin 5 [DGND, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error (excluded)
+    @(44.45 mm, 177.80 mm): Symbol #PWR0168 Pin 1 [Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error (excluded)
+    @(81.28 mm, 177.80 mm): Symbol #PWR0169 Pin 1 [Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error (excluded)
+    @(102.87 mm, 46.99 mm): Symbol U13 Pin 13 [AVDD, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error (excluded)
+    @(102.87 mm, 49.53 mm): Symbol U13 Pin 4 [VR_DIG, Power input, Line]
+[pin_to_pin]: Conflict problem between pins
+    ; warning (excluded)
+    @(102.87 mm, 64.77 mm): Symbol U13 Pin 23 [OUT_A-, Output, Line]
+    @(102.87 mm, 62.23 mm): Symbol U13 Pin 26 [OUT_A+, Output, Line]
+    Intentional PBTL wiring
+[pin_to_pin]: Conflict problem between pins
+    ; warning (excluded)
+    @(102.87 mm, 69.85 mm): Symbol U13 Pin 17 [OUT_B+, Output, Line]
+    @(102.87 mm, 72.39 mm): Symbol U13 Pin 20 [OUT_B-, Output, Line]
+    Intentional PBTL wiring
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error (excluded)
+    @(102.87 mm, 46.99 mm): Symbol U13 Pin 13 [AVDD, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error (excluded)
+    @(102.87 mm, 49.53 mm): Symbol U13 Pin 4 [VR_DIG, Power input, Line]
+[pin_to_pin]: Conflict problem between pins
+    ; warning (excluded)
+    @(102.87 mm, 69.85 mm): Symbol U13 Pin 17 [OUT_B+, Output, Line]
+    @(102.87 mm, 62.23 mm): Symbol U13 Pin 26 [OUT_A+, Output, Line]
+    BTL out
+[pin_to_pin]: Conflict problem between pins
+    ; warning (excluded)
+    @(102.87 mm, 72.39 mm): Symbol U13 Pin 20 [OUT_B-, Output, Line]
+    @(102.87 mm, 64.77 mm): Symbol U13 Pin 23 [OUT_A-, Output, Line]
+    BTL out
+
+***** Sheet /LEDs/
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(35.56 mm, 76.20 mm): Symbol LED1 Pin 3 [DIN, Unspecified, Line]
+    @(99.06 mm, 121.92 mm): Symbol R73 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(35.56 mm, 78.74 mm): Symbol LED1 Pin 4 [VDD, Unspecified, Line]
+    @(33.02 mm, 78.74 mm): Symbol #PWR0189 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Unspecified and Input are connected
+    ; warning
+    @(55.88 mm, 76.20 mm): Symbol LED1 Pin 2 [DOUT, Unspecified, Line]
+    @(69.85 mm, 76.20 mm): Symbol LED2 Pin 4 [DIN, Input, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(55.88 mm, 78.74 mm): Symbol LED1 Pin 1 [GND, Unspecified, Line]
+    @(58.42 mm, 81.28 mm): Symbol #PWR0191 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Unspecified and Output are connected
+    ; warning
+    @(234.95 mm, 76.20 mm): Symbol LED6 Pin 3 [DIN, Unspecified, Line]
+    @(219.71 mm, 76.20 mm): Symbol LED5 Pin 2 [DOUT, Output, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(234.95 mm, 78.74 mm): Symbol LED6 Pin 4 [VDD, Unspecified, Line]
+    @(232.41 mm, 78.74 mm): Symbol #PWR0200 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(255.27 mm, 78.74 mm): Symbol LED6 Pin 1 [GND, Unspecified, Line]
+    @(257.81 mm, 81.28 mm): Symbol #PWR0202 Pin 1 [Power input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error (excluded)
+    @(69.85 mm, 76.20 mm): Symbol LED2 Pin 4 [DIN, Input, Line]
+
+ ** ERC messages: 144  Errors 29  Warnings 115
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters
