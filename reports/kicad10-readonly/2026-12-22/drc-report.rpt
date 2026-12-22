@@ -1,0 +1,38 @@
+** Drc report for nest-mini-v2-drop-in-pcb.kicad_pcb **
+** Created on 2026-12-22T07:14:45 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 3 DRC violations **
+[clearance]: Clearance violation (netclass 'touch' clearance 0.5000 mm; actual 0.2500 mm)
+    Rule: netclass 'touch'; error (excluded)
+    @(123.0000 mm, 92.6000 mm): Track [Net-(U7-ELEC0)] on B.Cu, length 0.9500 mm
+    @(122.6000 mm, 93.5500 mm): Track [Net-(U7-REXT)] on B.Cu, length 0.3874 mm
+[clearance]: Clearance violation (netclass 'touch' clearance 0.5000 mm; actual 0.2500 mm)
+    Rule: netclass 'touch'; error (excluded)
+    @(123.0000 mm, 92.6000 mm): Track [Net-(U7-ELEC0)] on B.Cu, length 0.9500 mm
+    @(122.6000 mm, 93.1626 mm): Track [Net-(U7-REXT)] on B.Cu, length 0.6542 mm
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error (excluded)
+    @(120.8000 mm, 77.3000 mm): Footprint J3
+    @(120.7800 mm, 79.9000 mm): Footprint J1
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Silkscreen clearance
+    - Silkscreen clipped by solder mask
+    - Silkscreen clipped by board edge
+    - Text thickness out of range
+    - PTH inside courtyard
+    - NPTH inside courtyard
+    - Footprint component type doesn't match footprint pads
+    - Footprint not found in libraries
+    - Footprint doesn't match copy in library
+
+** End of Report **
