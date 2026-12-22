@@ -170,7 +170,7 @@ After the first flash, the S3 can update the P4 and the C6 over UART, controllin
 - U1 changed from TLV62569DRLR to TLV62569DBVR (SOT-23-5), the version verified by Espressif.
 - Qwiic connector (J4) added.
 
-The rev 3 design files of the prototype batch are in commit [`17d3002`](https://github.com/iMike78/nest-mini-drop-in-pcb/tree/17d3002).
+The last rev 3 design files are in commit [`17d3002`](https://github.com/iMike78/nest-mini-drop-in-pcb/tree/17d3002).
 
 ## Hardware changes in rev 3 (compared to rev 2)
 

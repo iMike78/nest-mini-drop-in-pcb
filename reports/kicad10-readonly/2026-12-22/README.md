@@ -1,6 +1,6 @@
 # KiCad 10 read-only ERC/DRC report
 
-Generated with KiCad CLI 10.0.7 on 2026-12-22 from commit `d4767b9` (rev 3 with the GNDA, buck and Qwiic changes). It replaces the 2026-09-26 baseline, which was taken before the rev 3 layout was finished. No repair, zone refill, board save, or design-file write was requested.
+Generated with KiCad CLI 10.0.7 on 2026-12-22 from commit `59b5580` (rev 4). It replaces the 2026-09-26 baseline, which was taken before the rev 3 layout was finished. No repair, zone refill, board save, or design-file write was requested.
 
 ## ERC
 
