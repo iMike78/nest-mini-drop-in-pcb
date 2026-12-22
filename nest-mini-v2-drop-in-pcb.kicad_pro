@@ -60,11 +60,11 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.0,
+          "min_clearance": 0.15,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 2,
-          "remove_islands": 0,
+          "remove_islands": 2,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
         }
@@ -1320,7 +1320,7 @@
         "uuid": "204e071a-14ed-47a0-be54-332ac2b951cf"
       }
     ],
-    "used_designators": "#PWR1-235,D1-6,AE1-2,L1-13,#PWRe1,C1-139,LED1-6,FB1-5,J1-5,MK1-3,POWER_IN1,Q1-3,R1-72,R74-76,#FLG1-11,SW1-2,TP1-11,U1-13,X1,Y1-3",
+    "used_designators": "#PWR1-235,D1-6,AE1-2,L1-13,#PWRe1,C1-139,LED1-6,FB1-5,J1-5,MK1-3,POWER_IN1,Q1-3,R1-72,R74-76,#FLG1-11,SW1-2,TP1-11,U1-13,X1,Y1-3,NT1",
     "variants": [
       {
         "description": "Projekt with S3, P4 and C6 for Thread/Matter capability",
