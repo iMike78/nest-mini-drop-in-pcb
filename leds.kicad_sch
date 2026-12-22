@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Drop in replacement PCB for Nest mini GEN2")
-		(date "2026-10-31")
-		(rev "v3")
+		(date "2026-12-22")
+		(rev "v4")
 		(company "by iMike78 (inpired by Onju voice and HA VPE)")
 	)
 	(lib_symbols

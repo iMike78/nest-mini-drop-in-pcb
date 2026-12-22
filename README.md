@@ -33,7 +33,7 @@ Developing new ESPHome features is out of scope for this repository. The Voice P
 ## Current status
 
 > [!CAUTION]
-> The rev 3 schematic and PCB are complete and pass ERC/DRC, but the design has **not yet been validated on hardware**. The first prototype batch (chip-antenna version) is being manufactured by Elecrow, and the hardware validation round starts when the boards arrive. Do not order production quantities from these files yet.
+> The design files are now at **rev 4**. The schematic and PCB are complete and pass ERC/DRC, but the design has **not yet been validated on hardware**. The first prototype batch is **rev 3** (chip-antenna version) and is being manufactured by Elecrow, and the hardware validation round starts when the boards arrive. Do not order production quantities from these files yet.
 
 - Schematic and layout are complete (KiCad 10), with schematic/PCB parity and no unconnected items.
 - The BOM / MPN review for the prototype batch is complete.
@@ -117,7 +117,7 @@ Use only one supply input at a time. When feeding +5 V or +3.3 V directly, the r
 
 ## Sensor expansion (Qwiic)
 
-J4 is a 4-pin Qwiic / STEMMA QT compatible connector (JST SH, 1.0 mm) for adding external I²C sensors without soldering. It was added after the first prototype batch, so those boards do not have it.
+J4 is a 4-pin Qwiic / STEMMA QT compatible connector (JST SH, 1.0 mm) for adding external I²C sensors without soldering. It was added in rev 4, so the rev 3 prototype boards do not have it.
 
 | J4 pin | Signal |
 |---|---|
@@ -162,7 +162,17 @@ After the first flash, the S3 can update the P4 and the C6 over UART, controllin
 - Custom DRC rules (`.kicad_dru`) allow the narrow RF track at the ESP32-S3 and ESP32-C6 antenna pins.
 - Intentional DRC exclusions (microphone pads at the acoustic openings, touch pads with NPTH, I²S fan-out, programming footprint overlap) are documented with reasons in the project file.
 
-## Hardware changes compared to rev 2
+## Hardware changes in rev 4 (compared to rev 3)
+
+- GNDA limited to the TAS5805M power stage and joined to GND at net tie NT1. R70 removed.
+- MIC_DATA_M_2 rerouted away from the GNDA area.
+- ESP32-P4 core supply: output capacitor C17 moved next to the inductor (L3), with more vias.
+- U1 changed from TLV62569DRLR to TLV62569DBVR (SOT-23-5), the version verified by Espressif.
+- Qwiic connector (J4) added.
+
+The rev 3 design files of the prototype batch are in commit [`17d3002`](https://github.com/iMike78/nest-mini-drop-in-pcb/tree/17d3002).
+
+## Hardware changes in rev 3 (compared to rev 2)
 
 - XMOS XU316 replaced by ESP32-P4 (with its own flash and TLV62569 core supply).
 - ESP32-C6 section added as an assembly option (Full / No C6 variants).
