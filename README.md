@@ -33,7 +33,7 @@ Developing new ESPHome features is out of scope for this repository. The Voice P
 ## Current status
 
 > [!CAUTION]
-> The rev 3 schematic and PCB are complete and pass ERC/DRC, but the design has **not yet been validated on hardware**. The first prototype batch (chip-antenna version) is being manufactured by Elecrow, and the hardware validation round starts when the boards arrive. Do not order production quantities from these files yet.
+> The design files are now at **rev 4**. The schematic and PCB are complete and pass ERC/DRC, but the design has **not yet been validated on hardware**. The first prototype batch is **rev 3** (chip-antenna version) and is being manufactured by Elecrow, and the hardware validation round starts when the boards arrive. Do not order production quantities from these files yet.
 
 - Schematic and layout are complete (KiCad 10), with schematic/PCB parity and no unconnected items.
 - The BOM / MPN review for the prototype batch is complete.
@@ -80,7 +80,7 @@ The ESP32-P4 replaces the XMOS XU316 used in earlier revisions.
 - **Amplifier → P4 (AEC reference):** the TAS5805M SDOUT goes to the ESP32-P4, which receives BCLK/LRCK from the same I²S bus, so the P4 gets the post-DSP playback signal as the echo-cancellation reference.
 - **S3 ↔ P4:** I²S data line from the P4 to the S3 (I2S_DIN_SEC, processed microphone audio) and a second I²S clock pair (I2S2 BCLK/LRCLK), plus UART, P4_BOOT and P4_RST driven by the S3.
 - **S3 ↔ C6:** UART plus C6 reset and GPIO9 (boot), driven by the S3, for firmware updates of the C6 from the S3.
-- **I²C bus:** S3, TAS5805M and MPR121.
+- **I²C bus:** S3, TAS5805M, MPR121 and the Qwiic connector (J4).
 
 ## Power
 
@@ -115,6 +115,31 @@ Use only one supply input at a time. When feeding +5 V or +3.3 V directly, the r
 - 3 PDM microphones, connected to the ESP32-P4 through an SN74LVC125A buffer.
 - The original mute slide switch (flex cable pin 2) is read by the S3 and also acts **in hardware**: in the muted position the microphone LDO is switched off and the buffer outputs go high-impedance, so the microphones cannot be enabled from firmware.
 
+## Sensor expansion (Qwiic)
+
+J4 is a 4-pin Qwiic / STEMMA QT compatible connector (JST SH, 1.0 mm) for adding external I²C sensors without soldering. It was added in rev 4, so the rev 3 prototype boards do not have it.
+
+| J4 pin | Signal |
+|---|---|
+| 1 | GND |
+| 2 | 3.3 V (S3 supply rail) |
+| 3 | SDA (ESP32-S3 GPIO5) |
+| 4 | SCL (ESP32-S3 GPIO6) |
+
+Sensors on J4 are handled by the ESP32-S3, so any I²C sensor supported by ESPHome can be used. Some examples:
+
+| Measurement | Sensor | ESPHome default address |
+|---|---|---|
+| Temperature, humidity | SHT4x | 0x44 |
+| Temperature, humidity, pressure | BME280 | 0x77 |
+| CO₂, temperature, humidity | SCD4x | 0x62 |
+| Air quality (VOC / NOx) | SGP4x | 0x59 |
+| Ambient light | BH1750 / VEML7700 | 0x23 / 0x10 |
+
+- J4 shares the internal I²C bus with the amplifier and the touch controller. Addresses **0x2C** (TAS5805M) and **0x5A** (MPR121) are already in use.
+- 3.3 V only. The bus already has 4.7 kΩ pull-ups on the board.
+- The Nest Mini enclosure has very little free space, so most sensor boards will not fit inside. Expect to mount the sensor outside and route the cable out. Temperature sensors also read more accurately away from the heat of the board.
+
 ## Programming
 
 Each ESP has its own unpopulated 5-pin pogo / header footprint: GND, BOOT, RST, USB D−, USB D+.
@@ -129,14 +154,25 @@ After the first flash, the S3 can update the P4 and the C6 over UART, controllin
 
 ## PCB
 
-- 4 layers, 1.6 mm: F.Cu signal / In1 solid GND / In2 power planes / B.Cu signal.
+- 4 layers, 1.6 mm: F.Cu signal / In1 GND / In2 power planes / B.Cu signal.
+- In1 is a solid ground layer with a separate GNDA area under the TAS5805M power stage. GNDA joins GND at a single point next to the amplifier (net tie NT1), and no I²S or I²C trace crosses the gap between the two.
 - All vias 0.4 / 0.3 mm (24 thermal vias under the TAS5805M).
 - Two Johanson 2450AT18A100E chip antennas (S3 and C6), each with its own keepout, LC matching network, RF netclass and GND via fence.
 - GND stitching vias along the board edge.
 - Custom DRC rules (`.kicad_dru`) allow the narrow RF track at the ESP32-S3 and ESP32-C6 antenna pins.
 - Intentional DRC exclusions (microphone pads at the acoustic openings, touch pads with NPTH, I²S fan-out, programming footprint overlap) are documented with reasons in the project file.
 
-## Hardware changes compared to rev 2
+## Hardware changes in rev 4 (compared to rev 3)
+
+- GNDA limited to the TAS5805M power stage and joined to GND at net tie NT1. R70 removed.
+- MIC_DATA_M_2 rerouted away from the GNDA area.
+- ESP32-P4 core supply: output capacitor C17 moved next to the inductor (L3), with more vias.
+- U1 changed from TLV62569DRLR to TLV62569DBVR (SOT-23-5), the version verified by Espressif.
+- Qwiic connector (J4) added.
+
+The last rev 3 design files are in commit [`17d3002`](https://github.com/iMike78/nest-mini-drop-in-pcb/tree/17d3002).
+
+## Hardware changes in rev 3 (compared to rev 2)
 
 - XMOS XU316 replaced by ESP32-P4 (with its own flash and TLV62569 core supply).
 - ESP32-C6 section added as an assembly option (Full / No C6 variants).

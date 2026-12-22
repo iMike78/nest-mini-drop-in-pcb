@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Drop in replacement PCB for Nest mini GEN2")
-		(date "2026-10-31")
-		(rev "v3")
+		(date "2026-12-22")
+		(rev "v4")
 		(company "by iMike78 (inpired by Onju voice and HA VPE)")
 	)
 	(lib_symbols
@@ -2516,7 +2516,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Regulator_Switching:TLV62569ADRL"
+		(symbol "Regulator_Switching:TLV62569DBV"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -2533,7 +2533,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "TLV62569ADRL"
+			(property "Value" "TLV62569DBV"
 				(at 0 6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2544,7 +2544,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-563"
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
 				(at 1.27 -6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2557,7 +2557,7 @@
 					(justify left)
 				)
 			)
-			(property "Datasheet" "https://www.ti.com/lit/gpn/tlv62569a"
+			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tlv62569.pdf"
 				(at -6.35 11.43 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2568,7 +2568,7 @@
 					)
 				)
 			)
-			(property "Description" "High Efficiency Synchronous Buck Converter with forced PWM, Adjustable Output 0.6V-5.5V, 2A, SOT-563-6"
+			(property "Description" "High Efficiency Synchronous Buck Converter, Adjustable Output 0.6V-5.5V, 2A, SOT-23-5"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2590,7 +2590,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "SOT*563*"
+			(property "ki_fp_filters" "SOT?23*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2601,7 +2601,7 @@
 					)
 				)
 			)
-			(symbol "TLV62569ADRL_0_1"
+			(symbol "TLV62569DBV_0_1"
 				(rectangle
 					(start -5.08 5.08)
 					(end 5.08 -5.08)
@@ -2614,11 +2614,11 @@
 					)
 				)
 			)
-			(symbol "TLV62569ADRL_1_1"
+			(symbol "TLV62569DBV_1_1"
 				(pin input line
-					(at 7.62 0 180)
+					(at -7.62 0 0)
 					(length 2.54)
-					(name "FB"
+					(name "EN"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2651,10 +2651,10 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at -7.62 2.54 0)
+				(pin power_out line
+					(at 7.62 2.54 180)
 					(length 2.54)
-					(name "VIN"
+					(name "SW"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2669,10 +2669,10 @@
 						)
 					)
 				)
-				(pin power_out line
-					(at 7.62 2.54 180)
+				(pin power_in line
+					(at -7.62 2.54 0)
 					(length 2.54)
-					(name "SW"
+					(name "VIN"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2688,9 +2688,9 @@
 					)
 				)
 				(pin input line
-					(at -7.62 0 0)
+					(at 7.62 0 180)
 					(length 2.54)
-					(name "EN"
+					(name "FB"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2698,25 +2698,6 @@
 						)
 					)
 					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 5.08 -2.54 180)
-					(length 2.54)
-					(hide yes)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -15038,7 +15019,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Regulator_Switching:TLV62569ADRL")
+		(lib_id "Regulator_Switching:TLV62569DBV")
 		(at 182.88 97.79 0)
 		(unit 1)
 		(body_style 1)
@@ -15059,7 +15040,7 @@
 				)
 			)
 		)
-		(property "Value" "TLV62569DRLR"
+		(property "Value" "TLV62569DBVR"
 			(at 182.88 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15069,7 +15050,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-563"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
 			(at 184.15 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -15093,7 +15074,7 @@
 				)
 			)
 		)
-		(property "Description" "High Efficiency Synchronous Buck Converter with forced PWM, Adjustable Output 0.6V-5.5V, 2A, SOT-563-6"
+		(property "Description" "High Efficiency Synchronous Buck Converter, Adjustable Output 0.6V-5.5V, 2A, SOT-23-5"
 			(at 182.88 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -15192,7 +15173,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "TLV62569DRLR"
+		(property "Manufacturer Part" "TLV62569DBVR"
 			(at 182.88 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -15203,22 +15184,19 @@
 				)
 			)
 		)
-		(pin "4"
+		(pin "3"
 			(uuid "59896737-5f02-4d6a-91b9-18b4943440b7")
 		)
-		(pin "3"
+		(pin "4"
 			(uuid "10a96d3b-16f5-470f-bb8d-689249463bad")
 		)
-		(pin "5"
+		(pin "1"
 			(uuid "af80aea5-4352-4543-adc5-0ac8130b83ea")
 		)
 		(pin "2"
 			(uuid "e86149cc-dbae-443b-8e78-0cf0666d0c7c")
 		)
-		(pin "6"
-			(uuid "68ac7dcb-f614-4ba0-8405-11a33984d752")
-		)
-		(pin "1"
+		(pin "5"
 			(uuid "ac1fbea0-f880-4cf3-8b0c-78391c83287d")
 		)
 		(instances

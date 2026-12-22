@@ -1,4 +1,4 @@
-ERC report (2026-12-22T07:14:41, Encoding UTF8)
+ERC report (2026-12-22T09:25:38, Encoding UTF8)
 Report includes: Errors, Warnings, Exclusions
 
 ***** Sheet /
@@ -193,7 +193,10 @@ Report includes: Errors, Warnings, Exclusions
     @(59.69 mm, 125.73 mm): Symbol #PWR040 [ESP_3V3]
 [lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
     ; warning
-    @(73.66 mm, 171.45 mm): Symbol #PWR044 [ESP_3V3]
+    @(63.50 mm, 171.45 mm): Symbol #PWR044 [ESP_3V3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
+    ; warning
+    @(96.52 mm, 182.88 mm): Symbol #PWR0119 [ESP_3V3]
 [footprint_link_issues]: The current configuration does not include the footprint library 'Onju'
     ; warning
     @(125.73 mm, 76.20 mm): Symbol U5 [ESP32-S3R8]
@@ -202,7 +205,7 @@ Report includes: Errors, Warnings, Exclusions
     @(125.73 mm, 76.20 mm): Symbol U5 [ESP32-S3R8]
 [lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
     ; warning
-    @(153.67 mm, 154.94 mm): Symbol #PWR046 [ESP_3V3]
+    @(166.37 mm, 154.94 mm): Symbol #PWR046 [ESP_3V3]
 [lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
     ; warning
     @(167.64 mm, 43.18 mm): Symbol #PWR048 [ESP_3V3]
@@ -242,6 +245,9 @@ Report includes: Errors, Warnings, Exclusions
 [lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
     ; warning
     @(44.45 mm, 177.80 mm): Symbol #PWR0168 [PVDD1]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Onju'
+    ; warning
+    @(50.80 mm, 132.08 mm): Symbol NT1 [NetTie_2]
 [lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
     ; warning
     @(81.28 mm, 177.80 mm): Symbol #PWR0169 [PVDD1]
@@ -251,9 +257,6 @@ Report includes: Errors, Warnings, Exclusions
 [lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
     ; warning
     @(85.09 mm, 67.31 mm): Symbol U13 [TAS5805MPWPR]
-[lib_symbol_issues]: The current configuration does not include the symbol library 'Seeed_libdb'
-    ; warning
-    @(121.92 mm, 172.72 mm): Symbol R70 [Resistors/301010000]
 [lib_symbol_issues]: The current configuration does not include the symbol library 'New_Library'
     ; warning
     @(157.48 mm, 22.86 mm): Symbol #PWR0183 [PVDD1]
@@ -389,10 +392,14 @@ Report includes: Errors, Warnings, Exclusions
     @(397.51 mm, 201.93 mm): Symbol #PWR0156 Pin 1 [Power input, Line]
 
 ***** Sheet /AUDIO/
-[multiple_net_names]: Both GNDA and DGND are attached to the same items; GNDA will be used in the netlist
+[multiple_net_names]: Both GND and DGND are attached to the same items; GND will be used in the netlist
     ; warning
-    @(168.91 mm, 33.02 mm): Symbol #PWR0185 Pin 1 [Power input, Line]
+    @(180.34 mm, 52.07 mm): Symbol #PWR0127 Pin 1 [Power input, Line]
     @(102.87 mm, 95.25 mm): Symbol U13 Hidden pin 5 [DGND, Power input, Line]
+[multiple_net_names]: Both GNDA and PGND are attached to the same items; GNDA will be used in the netlist
+    ; warning
+    @(55.88 mm, 132.08 mm): Symbol #PWR0164 Pin 1 [Power input, Line]
+    @(102.87 mm, 97.79 mm): Symbol U13 Hidden pin 24 [PGND, Power input, Line]
 [power_pin_not_driven]: Input Power pin not driven by any Output Power pins
     ; error (excluded)
     @(44.45 mm, 177.80 mm): Symbol #PWR0168 Pin 1 [Power input, Line]
@@ -465,7 +472,7 @@ Report includes: Errors, Warnings, Exclusions
     ; error (excluded)
     @(69.85 mm, 76.20 mm): Symbol LED2 Pin 4 [DIN, Input, Line]
 
- ** ERC messages: 144  Errors 29  Warnings 115
+ ** ERC messages: 146  Errors 29  Warnings 117
 
  ** Ignored checks:
     - Global label only appears once in the schematic
